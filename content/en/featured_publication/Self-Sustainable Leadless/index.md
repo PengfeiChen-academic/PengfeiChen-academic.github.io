@@ -2,7 +2,7 @@
 title: "Self-Sustaining Leadless Intracardiac Pacemaker Powered by Triboelectric Nanogenerator"
 pubs: _**Science Advances**_, 2026, Accepted
 author_text: "**Pengfei Chen**, Ruoxing Wang, Eric Schmuck, Derui Wang, Daniel Modaff, Ting Zhou, Satoru Osaki, Wenjian Liu, Fengdan Pan, Jin-Kyeom Kim, Youyi Tai, Paige Munns, Devon K Klipsic, Bo Liu, Xudong Wang"
-date: 2026-07
+date: 2026-07-01
 summary: ""
 featured: true
 # 详情页面的 社交按钮图标 不展示 
